@@ -1,0 +1,7 @@
+organization=maemiliarv
+projectKey=maemiliarv_ProyectoIA
+serverUrl=https://sonarcloud.io
+serverVersion=8.0.0.85848
+dashboardUrl=https://sonarcloud.io/dashboard?id=maemiliarv_ProyectoIA
+ceTaskId=AZ2xJzOuh2NSdWAmH5ec
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AZ2xJzOuh2NSdWAmH5ec
